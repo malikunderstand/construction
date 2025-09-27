@@ -1,0 +1,666 @@
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Double Storey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="project.css" />
+    <style>
+      .divss {
+        margin-top: 14%;
+        padding: 20px;
+        text-align: center;
+      }
+      .divss h2 {
+        font-weight: bold;
+        font-size: 25px;
+      }
+      .divss h3 {
+        margin-top: 80px;
+        color: midnightblue;
+        font-weight: bold;
+        font-size: 20px;
+      }
+      .slide {
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        gap: 1px;
+      }
+      .item img {
+        width: 300;
+      }
+
+      .carousel {
+        margin-left: 2%;
+        margin-right: 7%;
+        margin-bottom: 20%;
+        width: 300px;
+        height: 200px;
+      }
+      @media (max-width: 992px) {
+        .slide {
+          display: grid;
+          grid-template-columns: auto auto auto;
+          gap: 1px;
+        }
+      }
+      @media (max-width: 768px) {
+        .slide {
+          display: grid;
+          grid-template-columns: auto auto;
+          gap: 1px;
+          margin-left: 25px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .slide {
+          display: grid;
+          grid-template-columns: auto;
+          gap: 1px;
+          margin-left: 50px;
+        }
+        .divss {
+          margin-top: 17%;
+        }
+        @media (max-width: 360px) {
+          .slide {
+            display: grid;
+            grid-template-columns: auto;
+            gap: 1px;
+            width: 300px;
+            margin-left: 14px;
+          }
+          .divss {
+            margin-top: 20%;
+          }
+          .divss h2 {
+            font-size: 15px;
+          }
+          .divss p {
+            font-size: 12px;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!--Navsection-->
+    <nav>
+      <ul class="navbar-nav">
+        <li>1300&nbsp297&nbsp723</li>
+      </ul>
+      <ul class="navbar-nav">
+        <li>info@signaturelivinghomes.com.au</li>
+      </ul>
+      <ul class="navbar-nav">
+        <li>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Facebook"
+          >
+            <i class="bx bxl-facebook"></i>
+          </a>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Instagram"
+          >
+            <i class="bx bxl-instagram"></i>
+          </a>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Youtube"
+          >
+            <i class="bx bxl-youtube"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!--Header section-->
+    <header
+      id="header"
+      style="
+        background-color: #092c47;
+        width: 100%;
+        left: 0%;
+        text-align: center;
+      "
+    >
+      <div class="div">
+        <img src="images/logo.png" alt="logo" />
+      </div>
+      <div class="navicon">
+        <ul>
+          <li>
+            <a href="#navmenu" id="icon"
+              ><i class="bx bx-menu" style="font-size: 17px"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <div class="menu" id="menu">
+        <ul class="dropdown">
+          <li><a href="index.html">HOME&nbsp|</a></li>
+          <li class="dropdown">
+            <a
+              href="about.html"
+              class="data-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              ABOUT<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/comitment.html"
+                class="dropdown-item"
+                style="color: black"
+                >Our Comitment</a
+              >
+            </div>
+          </li>
+          <li class="dropdown">
+            <a
+              href="inclusion.html"
+              class="data-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              INCLUSION<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/detailed.html"
+                class="dropdown-item"
+                style="color: black"
+                >Detailed Inclusions</a
+              >
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a
+              href="#recent-handovers"
+              class="dropdown-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              RECENT HANDOVERS<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/singal.html"
+                class="dropdown-item"
+                style="color: black"
+                >Single Storey</a
+              >
+              <br />
+              <a
+                href="../construction/double.html"
+                class="dropdown-item"
+                style="color: black"
+                >Double Storey</a
+              >
+            </div>
+          </li>
+          <li><a href="testimonal.html">TESTIMONIALS&nbsp|</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="divss">
+      <h2>RECENT HANDOVER GALLERY</h2>
+      <p>Some of our Recent Projects Handover Gallery</p>
+      <h3>DOUBLE STOREY HOUSE</h3>
+    </div>
+    <br />
+    <!--Images Slider-->
+    <div class="slide">
+      <div id="myCarousel" class="carousel slide" data-ride="carousel">
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner">
+          <div class="item active">
+            <img src="double/w.jpg" alt="Los Angeles" />
+            <div class="carousel-caption">
+              <p>WOODPACK STREET</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <img src="double/w1.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w2.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w3.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w4.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w5.jpg" alt="New York" />
+          </div>
+          <div class="item">
+            <img src="double/w6.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w7.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w8.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w9.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w10.jpg" alt="New York" />
+          </div>
+          <div class="item">
+            <img src="double/w11.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w12.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w13.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w14.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w15.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w16.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/w17.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/w18.jpg" alt="New York" />
+          </div>
+        </div>
+
+        <!-- Left and right controls -->
+        <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+          <span class="glyphicon glyphicon-chevron-left"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel" data-slide="next">
+          <span class="glyphicon glyphicon-chevron-right"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+
+      <div id="myCarousel1" class="carousel slide" data-ride="carousel">
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner">
+          <div class="item active">
+            <img src="double/g.jpg" alt="Los Angeles" />
+            <div class="carousel-caption">
+              <p>GRACILIS STREET</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <img src="double/g1.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g2.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g3.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g4.jpg" alt="New York" />
+          </div>
+          <div class="item">
+            <img src="double/g5.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g6.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g7.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g8.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g9.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g10.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g11.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g12.jpg" alt="New York" />
+          </div>
+          <div class="item">
+            <img src="double/g13.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g14.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g15.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/g16.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/g17.jpg" alt="Chicago" />
+          </div>
+        </div>
+
+        <!-- Left and right controls -->
+        <a class="left carousel-control" href="#myCarousel1" data-slide="prev">
+          <span class="glyphicon glyphicon-chevron-left"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel1" data-slide="next">
+          <span class="glyphicon glyphicon-chevron-right"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+
+      <div id="myCarousel2" class="carousel slide" data-ride="carousel">
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner">
+          <div class="item active">
+            <img src="double/l.jpg" alt="Los Angeles" />
+            <div class="carousel-caption">
+              <p>LAPWING WAY, PLUMTON</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <img src="double/l1.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l2.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l3.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l4.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l5.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l6.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l7.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l8.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l9.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l10.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l11.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l12.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l13.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l14.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l15.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/l16.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/l17.jpg" alt="Chicago" />
+          </div>
+        </div>
+
+        <!-- Left and right controls -->
+        <a class="left carousel-control" href="#myCarousel2" data-slide="prev">
+          <span class="glyphicon glyphicon-chevron-left"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel2" data-slide="next">
+          <span class="glyphicon glyphicon-chevron-right"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+
+      <div id="myCarousel4" class="carousel slide" data-ride="carousel">
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner">
+          <div class="item active">
+            <img src="double/h.jpg" alt="Los Angeles" />
+            <div class="carousel-caption">
+              <p>Horologium Road, Austral</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <img src="double/h1.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h2.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h3.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h4.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h5.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h6.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h7.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h8.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h9.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h10.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h11.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h12.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h13.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h14.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h15.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h16.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h17.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h18.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h19.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h20.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h21.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h22.jpg" alt="Chicago" />
+          </div>
+
+          <div class="item">
+            <img src="double/h23.jpg" alt="New York" />
+          </div>
+
+          <div class="item">
+            <img src="double/h24.jpg" alt="New York" />
+          </div>
+        </div>
+
+        <!-- Left and right controls -->
+        <a class="left carousel-control" href="#myCarousel4" data-slide="prev">
+          <span class="glyphicon glyphicon-chevron-left"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel4" data-slide="next">
+          <span class="glyphicon glyphicon-chevron-right"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+    </div>
+
+    <!--Section six -->
+    <section class="wraps8">
+      <div class="wrapper7">
+        <div class="box7">
+          <img src="images/logo.png" alt="logo" id="log" />
+        </div>
+        <div class="box7">
+          <h3>CONTACT US</h3>
+          <p>
+            Suite 203, Leve 2, 20 Lexington Drive,<br />Bella Vista 2153<br />1300&nbsp297&nbsp723<br />info@signaturelivinghomes.com.au
+          </p>
+        </div>
+        <div class="box7">
+          <h3 id="head">Menu</h3>
+          <ul>
+            <li><a href="project.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="singal.html">Recent Handover</a></li>
+            <li><a href="inclusion.html">Inclusions</a></li>
+            <li><a href="testimonal.html">Testimonals</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="box7">
+          <img src="images/logo8.png" alt="" width="50px" height="40vh" /><img
+            src="images/logo9.png"
+            alt=""
+            width="50px"
+            height="40vh"
+          />
+          <br /><br />
+          <img src="images/logo10.png" alt="" width="200px" />
+        </div>
+      </div>
+    </section>
+    <footer>Copyright 2024 © Signature Living Homes Pty Ltd.</footer>
+    <script src="project.js"></script>
+  </body>
+</html>

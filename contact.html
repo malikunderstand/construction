@@ -1,0 +1,248 @@
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <!--Navsection-->
+    <nav>
+      <ul class="navbar-nav">
+        <li>1300&nbsp297&nbsp723</li>
+      </ul>
+      <ul class="navbar-nav">
+        <li>info@signaturelivinghomes.com.au</li>
+      </ul>
+      <ul class="navbar-nav">
+        <li>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Facebook"
+          >
+            <i class="bx bxl-facebook"></i>
+          </a>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Instagram"
+          >
+            <i class="bx bxl-instagram"></i>
+          </a>
+          <a
+            href=""
+            data-toggle="tooltip"
+            data-placement="top"
+            title="Follow On Youtube"
+          >
+            <i class="bx bxl-youtube"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!--Header section-->
+    <header
+      id="header"
+      style="
+        background-color: #092c47;
+        width: 100%;
+        left: 0%;
+        text-align: center;
+      "
+    >
+      <div class="div">
+        <img src="images/logo.png" alt="logo" />
+      </div>
+      <div class="navicon">
+        <ul>
+          <li>
+            <a href="#navmenu" id="icon"
+              ><i class="bx bx-menu" style="font-size: 17px"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <div class="menu" id="menu">
+        <ul class="dropdown">
+          <li><a href="index.html">HOME&nbsp|</a></li>
+          <li class="dropdown">
+            <a
+              href="about.html"
+              class="data-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              ABOUT<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/comitment.html"
+                class="dropdown-item"
+                style="color: black"
+                >Our Comitment</a
+              >
+            </div>
+          </li>
+          <li class="dropdown">
+            <a
+              href="inclusion.html"
+              class="data-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              INCLUSION<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/detailed.html"
+                class="dropdown-item"
+                style="color: black"
+                >Detailed Inclusions</a
+              >
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a
+              href="#recent-handovers"
+              class="dropdown-toggle"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              RECENT HANDOVERS<i class="bx bx-chevron-down"></i>&nbsp|
+            </a>
+            <div class="dropdown-menu">
+              <a
+                href="../construction/singal.html"
+                class="dropdown-item"
+                style="color: black"
+                >Single Storey</a
+              >
+              <br />
+              <a
+                href="../construction/double.html"
+                class="dropdown-item"
+                style="color: black"
+                >Double Storey</a
+              >
+            </div>
+          </li>
+          <li><a href="testimonal.html">TESTIMONIALS&nbsp|</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!---->
+    <div class="wrapper8"></div>
+    <!--Section six -->
+    <section
+      class="wraps7"
+      style="background-color: #092c47; color: white; padding: 20px"
+    >
+      <h2>CONTACT US</h2>
+      <p style="margin-bottom: 30px">
+        Interested in learning more about the Signature Living Homes sales
+        process or have a homebuyer question that isn’t covered online? We’d
+        love to hear from you.<br />
+        Contact us us via the form below
+      </p>
+      <div class="wrapper6">
+        <div class="box6" style="margin-top: 30px">
+          <h3>For Enquiries contact:</h3>
+          <p>
+            Sunny Manani<br />
+            Director<br />
+            Address: Suite 203, Level 2, 20B<br />
+            Lexington Drive, Bella Vista 2153<br />
+            Phone: 1300 297 723<br />
+          </p>
+        </div>
+        <div
+          class="box6"
+          style="background-color: white; color: black; padding: 10px"
+        >
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="">YourFullName</label>
+              <input type="text" id="from_name" name="from_name" />
+            </div>
+            <div class="form-group">
+              <label for="">Your Email</label>
+              <input type="email" id="user_email" name="user_email" />
+            </div>
+            <div class="form-group">
+              <label for="">Your Mobile</label>
+              <input type="phone" id="phone" name="phone" />
+            </div>
+            <div class="form-group">
+              <label for="">Your Message</label>
+              <textarea name="message" id="message"></textarea>
+              <br />
+              <input type="submit" id="btn" />
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- <section>
+      <div id="map" style="height: 500px"></div>
+    </section> -->
+    <!--Section six -->
+    <section class="wraps8">
+      <div class="wrapper7">
+        <div class="box7">
+          <img src="images/logo.png" alt="logo" id="log" />
+        </div>
+        <div class="box7">
+          <h3>CONTACT US</h3>
+          <p>
+            Suite 203, Leve 2, 20 Lexington Drive,<br />Bella Vista 2153<br />1300&nbsp297&nbsp723<br />info@signaturelivinghomes.com.au
+          </p>
+        </div>
+        <div class="box7">
+          <h3 id="head">Menu</h3>
+          <ul>
+            <li><a href="project.css">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="singal.html">Recent Handover</a></li>
+            <li><a href="inclusion.html">Inclusions</a></li>
+            <li><a href="testimonal.html">Testimonals</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="box7">
+          <img src="images/logo8.png" alt="" width="50px" height="40vh" /><img
+            src="images/logo9.png"
+            alt=""
+            width="50px"
+            height="40vh"
+          />
+          <br /><br />
+          <img src="images/logo10.png" alt="" width="200px" />
+        </div>
+      </div>
+    </section>
+    <footer>Copyright 2024 © Signature Living Homes Pty Ltd.</footer>
+    <script src="project.js"></script>
+  </body>
+</html>
